@@ -62,6 +62,10 @@ Settings › Radio sets up a gamepad or a radio plugged in as a USB joystick. It
 
 Settings › Tuning keeps rates and rate-loop settings per airframe. Rates are entered in Betaflight's CLI units for any of its five rate types (Betaflight, Raceflight, KISS, Actual, Quick), with a curve plot and the centre and maximum rate per axis. Paste the output of `diff` or `dump` from the Betaflight CLI to import your own rates, or copy the sim's back out as CLI lines. The curves are ported from Betaflight 4.5.1. An airframe you haven't tuned flies exactly as in 1.0.
 
+![Settings, Tuning tab: Actual rates for the Vandal 5″ with its rate curves](docs/media/settings-tuning.jpg)
+
+<sub>Settings › Tuning on the stock Vandal 5″, captured from the running app in headless Chromium (software GL). Roll and pitch share a tune, so their curves overlap.</sub>
+
 ### Flight modes
 
 - **Cruise** levels itself and holds altitude. Start here.
