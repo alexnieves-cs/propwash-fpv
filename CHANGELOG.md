@@ -2,7 +2,7 @@
 
 ## 1.1.0 (unreleased)
 
-Work on the `v1.1` branch. Not merged or released yet. See [docs/ROADMAP.md](docs/ROADMAP.md) for what is done and what is left.
+Merged into `main` on 2026-11-28, not released yet. See [docs/ROADMAP.md](docs/ROADMAP.md) for what is done and what is left.
 
 ### Added
 
